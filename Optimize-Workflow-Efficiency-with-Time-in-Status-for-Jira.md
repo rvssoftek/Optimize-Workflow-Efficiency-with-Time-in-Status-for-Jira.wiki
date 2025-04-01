@@ -29,4 +29,3 @@ Continuous Improvement: Use the data for iterative process optimization, ensurin
 
 By tracking Time in Status, teams can gain invaluable insights into their processes, making it easier to remove inefficiencies, enhance productivity, and meet deadlines more consistently.
 
-Start Optimizing Your Jira Workflow Today,https://marketplace.atlassian.com/apps/1219732/time-in-status?tab=overview&hosting=cloud](https://marketplace.atlassian.com/apps/1219732/time-in-status?tab=overview&hosting=cloud)

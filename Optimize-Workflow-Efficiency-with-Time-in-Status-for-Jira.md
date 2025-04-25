@@ -16,7 +16,7 @@ Use Jira's Built-In Reports: Leverage Jira’s basic reporting tools to track th
 
 Advanced Insights with JQL: Use Jira Query Language (JQL) for custom reports, such as finding tasks that have been in a particular status for too long.
 
-Third-Party Apps: Integrate apps like [Time in Status for Jira](https://marketplace.atlassian.com/apps/1219732/time-in-status?tab=overview&hosting=cloud) (by SaaSJet) for more detailed, actionable reports on time spent in each status.
+Third-Party Apps: Integrate apps like https://marketplace.atlassian.com/apps/1226187/time-in-status-reports?hosting=cloud&tab=overviewfor more detailed, actionable reports on time spent in each status.
 
 Best Practices:
 Set Up Clear Workflows: Ensure your workflow is defined with distinct statuses that reflect your team’s process.
